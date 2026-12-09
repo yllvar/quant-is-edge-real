@@ -1,0 +1,9 @@
+{
+  "skill": "is-edge-real",
+  "version": "0.2.0",
+  "components": {
+    "glossary": "2534c0a7a9b2b3ec",
+    "metrics": "9518ed613455e559"
+  },
+  "source_commit": "none (unversioned clone)"
+}

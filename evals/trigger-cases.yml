@@ -1,0 +1,6 @@
+should:
+  - "Sharpe 0.8 over 3 years, I tried 20 variants. Significant?"
+  - "How many years to trust a Sharpe of 0.5?"
+should_not:
+  - "Build the backtest"
+  - "Audit this file line by line"
